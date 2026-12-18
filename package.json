@@ -1,0 +1,21 @@
+{
+  "name": "awesome-room-link-web-games",
+  "version": "1.0.0",
+  "description": "Curated list of zero-install room-link multiplayer, driving physics, and cozy open-web browser games + a zero-dependency CLI to inspect X-Frame-Options, CSP frame-ancestors, and WebGL COOP/COEP headers.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-iframe-policy.mjs"
+  },
+  "keywords": [
+    "web-games",
+    "html5-games",
+    "webgl",
+    "io-games",
+    "multiplayer",
+    "room-link",
+    "awesome-list",
+    "csp",
+    "godot-web"
+  ],
+  "license": "MIT"
+}
