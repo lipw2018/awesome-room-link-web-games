@@ -41,6 +41,10 @@ Zero-signup browser games where one host creates a room URL and drops it into Di
 > - **[Free GeoGuessr Browser Alternatives](https://playdica.com/alternatives/free-geoguessr-alternatives-browser)**
 > - **[Directorio en Español de Juegos .io y Salas Privadas](https://juegoswebzone.com/directorio)**
 
+### When everyone shares one device
+
+- **[Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play?players=2)** — Pass one phone or keyboard between 2–8 players. Each gets 45 seconds to cross three changing halls. The link sets the player count. Scores stay on that device.
+
 ---
 
 ## 2. Open-Web Driving Physics & Time-Trial Originals
