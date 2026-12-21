@@ -20,6 +20,12 @@ When low-effort game aggregators wrap these titles in unauthorized `<iframe>` ta
 node scripts/check-iframe-policy.mjs https://skribbl.io https://slowroads.io
 ```
 
+**Direct-link example.** [Purr Pier](https://purrpier.com/) is a free Phaser fishing MMO. Players meet in a public world on mobile or desktop. Open it in a new tab so the browser can load the game.
+
+| URL | HTTP | X-Frame-Options | CSP frame-ancestors | COOP / COEP (SharedArrayBuffer) | Recommendation |
+|---|---:|---|---|---|---|
+| https://purrpier.com/ | 200 | `DENY` | `frame-ancestors 'none'` | `—` / `—` | **Directory Profile Only (Blocks 3rd-party iframe)** |
+
 ---
 
 ## 1. Private Room-Link Multiplayer & `.io` Classics
